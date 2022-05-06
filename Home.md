@@ -5,5 +5,5 @@
 
 ## Alumno: Ricardo Medina Gómez
 
-Github: [Github](https://github.com/Ramego96)
+### Github Ricardo: [Github](https://github.com/Ramego96)
 
